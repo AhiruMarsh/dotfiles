@@ -1,0 +1,36 @@
+{
+  "name": "workspace",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu26.04",
+  "remoteUser": "vscode",
+  "features": {
+    "ghcr.io/devcontainers/features/aws-cli:1": {},
+    "ghcr.io/devcontainers/features/common-utils:2": {
+      "username": "vscode"
+    },
+    "ghcr.io/devcontainers/features/docker-in-docker:4": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/node:2": {},
+    "ghcr.io/devcontainers/features/terraform:1": {}
+  },
+  "onCreateCommand": "sudo chown -R vscode:vscode /workspaces/${localWorkspaceFolderBasename}",
+  "postStartCommand": "/bin/bash .devcontainer/postStartCommand.sh",
+  "mounts": [],
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "anthropic.claude-code",
+        "pkief.material-icon-theme"
+      ],
+      "settings": {
+        "workbench.iconTheme": "material-icon-theme"
+      }
+    },
+    "codespaces": {
+      "repositories": {
+        "AhiruMarsh/*": {
+          "permissions": "write-all"
+        }
+      }
+    }
+  }
+}
