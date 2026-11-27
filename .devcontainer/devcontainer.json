@@ -14,7 +14,6 @@
     "ghcr.io/devcontainers/features/terraform:1": {}
   },
   "onCreateCommand": "sudo chown -R vscode:vscode /workspaces/${localWorkspaceFolderBasename}",
-  "postCreateCommand": "/bin/bash .devcontainer/postCreateCommand.sh",
   "mounts": [],
   "customizations": {
     "vscode": {
