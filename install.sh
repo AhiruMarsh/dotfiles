@@ -8,7 +8,7 @@ SRC_DIR="${DOTFILES_DIR}/home"
 
 [ -d "${SRC_DIR}" ] || exit 0
 
-find "${SRC_DIR}" -type f ! -name '.gitkeep' -print0 | while IFS= read -r -d '' src; do
+find "${SRC_DIR}" -type f -print0 | while IFS= read -r -d '' src; do
   rel="${src#"${SRC_DIR}/"}"
   dest="${HOME}/${rel}"
   mkdir -p "$(dirname "${dest}")"
