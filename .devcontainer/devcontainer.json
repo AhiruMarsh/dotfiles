@@ -19,11 +19,13 @@
     "vscode": {
       "extensions": [
         "anthropic.claude-code",
+        "github.github-vscode-theme",
         "pkief.material-icon-theme"
       ],
       "settings": {
-        "workbench.iconTheme": "material-icon-theme",
         "editor.formatOnSave": true,
+        "workbench.colorTheme": "GitHub Dark Dimmed",
+        "workbench.iconTheme": "material-icon-theme",
         "[terraform]": {
           "editor.defaultFormatter": "hashicorp.terraform"
         },
